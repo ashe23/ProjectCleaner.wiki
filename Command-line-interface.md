@@ -2,7 +2,7 @@ Plugin have CLI interface for performing all operations from command line.
 
 ### How to use
 
-* Make sure 'ProjectCleaner' plugin installed in project and enabled!
+* Make sure 'ProjectCleaner' plugin is installed in project and enabled!
 * Open Terminal
 * Go to folder `{Location_Where_Engine_Installed}/UE_4.26/Engine/Binaries/Win64`
 * Run cli to fixup redirectors `UE4Editor.exe <GameName or uproject> -run=ResavePackages -fixupredirects -autocheckout -projectonly -unattended`
