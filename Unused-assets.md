@@ -1,6 +1,6 @@
 **For better understanding how plugin works, lets first define which assets we considering  **UNUSED**.**
 
-### Used asset criterias:
+Used asset criterias:
 * Primary Asset
 * Dependency of primary asset
 * Indirectly used
@@ -9,7 +9,7 @@
 
 So any asset that do not satisfies those criterias will be considered unused.
 
-## Now lets examine criteria one by one
+Now lets examine criteria one by one
 ### 1. Primary assets
 ![](https://i.ibb.co/XSCxTQd/2021-08-19-18-51-30.png)<br>
 Level assets for example are primary by default. But you can create primary assets by yourself.<br>
