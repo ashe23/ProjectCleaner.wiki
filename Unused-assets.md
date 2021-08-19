@@ -89,4 +89,4 @@ Available operations:
 
 ![](https://i.ibb.co/fY7qCLf/image.png)
 
-Excluded assets has their seperate tab
+Excluded assets wont be deleted and will be available for preview in seperate "ExcludedAssets" tab.
