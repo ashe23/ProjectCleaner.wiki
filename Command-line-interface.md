@@ -21,6 +21,11 @@ Project path : `C:\dev\ue4\MyProject`
 * -Check
 * -ScanDevContent
 * -DeleteEmptyFolders
-* -ExcludeAssets= /Game/Blueprint/M_TestMaterial.uasset
-* -ExcludeAssetsInPath = /Game/Blueprint/
-* -ExcludeAssetWithClass= Blueprint,Material
+* -ExcludeAssets = "/Game/Path1/Asset1.uasset , /Game/Path2/Asset2.uasset"
+* -ExcludeAssetsInPath = "/Game/Blueprint/"
+* -ExcludeAssetWithClass= "Blueprint,Material"
+
+### -Check
+> Shows only statistics. Wont perform any delete operations.
+![](https://i.ibb.co/cgJQg9Z/image.png)
+![](https://i.ibb.co/F49KnSj/image.png)
