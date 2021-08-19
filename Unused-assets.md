@@ -1,11 +1,11 @@
 **For better understanding how plugin works, lets first define which assets we considering  **UNUSED**.**
 
 ### Used asset criterias:
-1. Is Primary Asset
-1. Is Dependency of primary asset
-1. Used indirectly (in source code or config files)
-1. Has external referencers outside "/Game" folder
-1. Is excluded asset
+* Primary Asset
+* Dependency of primary asset
+* Indirectly used
+* Has external referencers outside "/Game" folder
+* Excluded asset
 
 So any asset that do not satisfies those criterias will be considered unused.
 
