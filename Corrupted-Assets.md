@@ -2,6 +2,7 @@ Any asset that exists in file explorer, but doesn`t exist in AssetRegistry will 
 
 There are number of reasons, why asset may end up corrupted.
 * Not deleted correctly
+* Simply copy pasted from another folder
 * Migrated from another project with different engine version.
 * Etc.
 
