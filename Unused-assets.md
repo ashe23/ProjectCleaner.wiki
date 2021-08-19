@@ -49,7 +49,10 @@ AMyActor::AMyActor()
 
 Now lets try to delete it from content browser<br>
 ![](https://i.ibb.co/1qbk8XV/image.png)<br>
+<br>
 As you can see engine wont warn us about asset being used in source code, if we delete it we will get CDO warning on next engine loading.
+<br>
+<br>
 ![](https://i.ibb.co/vQS7GBM/image.png)<br>
 
 So to prevent this from happening plugin scans following folders
@@ -58,3 +61,32 @@ So to prevent this from happening plugin scans following folders
 * Plugins (and its Config and Source folders)
 
 and finds all assets that used indirectly and those assets we also mark as used.
+You can see all of those assets in "Indirectly used assets" tab.<br>
+![](https://i.ibb.co/y0qFsYk/image.png)
+<br>
+<br>
+### 4. Has external referencers outside "/Game" folder
+Suppose we created Blueprint in 'Engine Content' folder, which uses some static mesh located in '/Game' folder<br>
+<br>
+![](https://i.ibb.co/fn8Xn4p/image.png)<br>
+![](https://i.ibb.co/FDP2b30/image.png)<br>
+<br>
+Now we have this type of connections in 'Reference Viewer'<br>
+![](https://i.ibb.co/c6FyR0T/image.png)<br>
+
+In this situation SM_Monkey will be considered used and wont be included in scanning.
+
+### 5) Is Excluded assets
+User can configure ProjectCleaner plugin scan methods and exclude specified assets from scanning.
+
+Available operations:
+* Exclude Options:
+> * Path
+> * Classes
+* Exclude selected assets
+* Exclude assets of this type
+
+
+![](https://i.ibb.co/fY7qCLf/image.png)
+
+Excluded assets has their seperate tab
