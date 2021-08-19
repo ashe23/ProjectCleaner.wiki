@@ -55,3 +55,11 @@ If no arguments given, then default settings will be used, which are
 * ScanDevContent = false
 * DeleteEmptyFolders = true
 * No excluded assets
+
+## Common errors
+If you see this type of error in terminal<br>
+<br>
+![](https://i.ibb.co/w0LzMM2/image.png)
+<br>
+That means that plugin disabled in project.<br>
+You must enable it and try again.
