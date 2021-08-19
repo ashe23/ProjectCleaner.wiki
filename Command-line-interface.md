@@ -29,3 +29,29 @@ Project path : `C:\dev\ue4\MyProject`
 > Shows only statistics. Wont perform any delete operations.
 ![](https://i.ibb.co/cgJQg9Z/image.png)
 ![](https://i.ibb.co/F49KnSj/image.png)
+
+### -ScanDevContent
+> Scan Developer Content folder or not
+
+### -DeleteEmptyFolders
+> Delete empty folders after unused assets deleted or not
+
+### -ExcludeAssets
+> Exclude given assets.<br>
+> Must be asset object path and seperated with comma if multiple assets. <br>
+> -ExcludeAssets="/Game/StarterContent/Textures/T_Wood_Walnut_N.T_Wood_Walnut_N" <br>
+> -ExcludeAssets="/Game/StarterContent/Textures/T_Wood_Walnut_N.T_Wood_Walnut_N,/Game/StarterContent/Props/SM_Statue.SM_Statue"
+
+### -ExcludeAssetsInPath 
+> Exclude all assets in given paths<br>
+> -ExcludeAssetsInPath="/Game/Blueprints,/Game/Materials"
+
+### -ExcludeAssetWithClass
+> Exclude assets with given class<br>
+> -ExcludeAssetsWithClass="Material"<br>
+> -ExcludeAssetsWithClass="Material,Texture2D"
+
+If no arguments given, then default settings will be used, which are
+* ScanDevContent = false
+* DeleteEmptyFolders = true
+* No excluded assets
