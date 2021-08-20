@@ -39,7 +39,7 @@ Now we have this type of connections in 'Reference Viewer'<br>
 
 In this situation SM_Monkey will be considered used and wont be included in scanning.
 
-### 5. Is Excluded assets
+### 5. Excluded assets
 User can configure ProjectCleaner plugin scan methods and exclude specified assets from scanning.
 
 Available operations:
