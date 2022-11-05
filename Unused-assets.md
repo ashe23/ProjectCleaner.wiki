@@ -2,11 +2,11 @@
 
 Used asset criterias:
 * Primary Asset
-* Editor Utility assets
 * Dependency of primary asset
 * Indirectly used
 * Has external referencers outside "/Game" folder
 * Excluded asset
+* Editor Utility assets
 
 So any asset that do not satisfies those criterias will be considered unused.
 
@@ -54,3 +54,6 @@ Available operations:
 ![](https://i.ibb.co/fY7qCLf/image.png)
 
 Excluded assets wont be deleted and will be available for preview in seperate "ExcludedAssets" tab.
+
+### 6. Editor Utility assets
+Those type of assets may not used in any level or primary assets, they intended to be used in editor, so we must not delete them.
