@@ -57,3 +57,5 @@ Excluded assets wont be deleted and will be available for preview in seperate "E
 
 ### 6. Editor Utility assets
 Those type of assets may not used in any level or primary assets, they intended to be used in editor, so we must not delete them.
+
+![editor_utility_assets](https://i.ibb.co/6g8zB2b/editor-utility-assets.png)
