@@ -2,6 +2,7 @@
 
 Used asset criterias:
 * Primary Asset
+* Editor Utility assets
 * Dependency of primary asset
 * Indirectly used
 * Has external referencers outside "/Game" folder
