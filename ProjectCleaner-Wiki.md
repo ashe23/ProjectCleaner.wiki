@@ -5,6 +5,9 @@
 
 ***
 
+## How to Use?
+Click on the `Scan Project` button to view the assets that have been detected. The results will be displayed in a per-folder tree view with detailed statistics on how many unused assets each folder contains. If you wish, you can exclude certain assets. Next, click on the "Clean Project" button, and it will delete all unused assets and empty folders in the project.
+
 ## Unused Assets
 
 Before understanding which assets are considered "Unused", we need to define the criteria for an asset being "Used". An asset is considered "Used" if it falls under any of the following categories:
@@ -94,4 +97,18 @@ If you want to view the excluded assets, you can activate the `ProjectCleaner Fi
 
 <p align="center">
 <img width="1000" alt="Screenshot 2023-06-04 014343" src="https://github.com/ashe23/ProjectCleaner/assets/8270558/a2211d16-c6f6-447e-a371-e4b967318e51">
+</p>
+
+## Corrupted Assets
+There may be situations when not all assets load correctly. While there could be many possible reasons that we can't cover exhaustively, all asset files with engine asset file extensions that are not loaded will be displayed in the `Assets Corrupted` tab.
+
+<p align="center">
+<img width="1000" alt="Screenshot 2023-06-04 015415" src="https://github.com/ashe23/ProjectCleaner/assets/8270558/e998cf9a-8442-4748-a5cc-c7d8365b5c3a">
+</p>
+
+## External Files
+The plugin also displays files that are not engine asset files but reside in the project's Content folder. Again, you can exclude the files you need and delete the rest. There may be situations where a folder appears empty in the `ContentBrowser`, but you can't delete it. In such cases, navigate to the `Files External` tab to view and remove all files you consider unused.
+<p align="center">
+<img width="1000" alt="Screenshot 2023-06-04 020016" src="https://github.com/ashe23/ProjectCleaner/assets/8270558/6494734e-a49d-42ae-b3c2-0506cd1f646f">
+
 </p>
