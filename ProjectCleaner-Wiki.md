@@ -12,8 +12,8 @@ Before understanding which assets are considered "Unused", we need to define the
 * The asset is a [Primary](#Primary) asset.
 * The asset is an [Editor](#Editor) specific asset.
 * The asset is [Indirect](#Indirect) .
-* The asset is **ExtReferenced**.
-* The asset is **Excluded**.
+* The asset is [ExtReferenced](#ExtReferenced).
+* The asset is [Excluded](#Excluded).
 * The asset is a dependency of another **Used** asset.
 
 Therefore, any asset that does not satisfy any of the above criteria is considered **Unused**.
@@ -78,3 +78,20 @@ All these assets are tracked by the plugin and can be viewed in the `Assets Indi
 </p>
 
 As you can see, our material that we used in the source code earlier is detected and will now be marked as a `Used` asset. For additional information, the file path and line number where the asset is used are also displayed.
+
+### ExtReferenced
+These are assets that have external references outside the project's `Content` folder.
+
+### Excluded
+While the plugin can detect most unused assets, there may be situations where a user might want to exclude certain types of assets from scanning. Fortunately, we have asset exclude settings where you can specify which folders, assets, or asset classes to exclude. Note that the buttons in the toolbar and the buttons in the context menu perform the same actions. 
+
+<p align="center">
+<img width="400" alt="Screenshot 2023-06-04 013832" src="https://github.com/ashe23/ProjectCleaner/assets/8270558/7c4c9768-57b8-4ecd-9dbc-1e768c3455a6">
+<img width="400" alt="Screenshot 2023-06-04 013945" src="https://github.com/ashe23/ProjectCleaner/assets/8270558/4d14fd73-6f21-4f5d-84f7-26d5d02c2a04">
+</p>
+
+If you want to view the excluded assets, you can activate the `ProjectCleaner Filters` -> `Assets Excluded` filter in the `ContentBrowser`.
+
+<p align="center">
+<img width="1000" alt="Screenshot 2023-06-04 014343" src="https://github.com/ashe23/ProjectCleaner/assets/8270558/a2211d16-c6f6-447e-a371-e4b967318e51">
+</p>
