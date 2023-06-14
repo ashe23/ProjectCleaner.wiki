@@ -6,7 +6,13 @@ Plugin have CLI interface for performing all operations from command line.
 * Open Terminal
 * Go to folder `{Location_Where_Engine_Installed}/UE_4.26/Engine/Binaries/Win64`
 * Run cli to fixup redirectors `UE4Editor.exe <GameName or uproject> -run=ResavePackages -fixupredirects -autocheckout -projectonly -unattended`
-* Run  `UE4Editor-Cmd.exe "{path_to_your_project}" -run=ProjectCleanerCLI`
+
+#### < v2.0.0
+* Run  `UE4Editor-Cmd.exe "{path_to_your_project}" -run=ProjectCleanerCLI {args}`
+
+#### v2.0.0
+* Run  `UE4Editor-Cmd.exe "{path_to_your_project}" -run=Pjc {args}`
+
 
 Example:<br>
 Engine Installed path : `W:\ue4_versions\UE_4.26\Engine\Binaries\Win64` <br>
@@ -17,13 +23,24 @@ Project path : `C:\dev\ue4\MyProject`
 <br>
 ![](https://i.ibb.co/sCgkK5m/img-09.png)
 
-### CLI parameters
+### CLI parameters (< v2.0.0)
 * -Check
 * -ScanDevContent
 * -DeleteEmptyFolders
 * -ExcludeAssets = "/Game/Path1/Asset1.uasset , /Game/Path2/Asset2.uasset"
 * -ExcludeAssetsInPath = "/Game/Blueprint/"
 * -ExcludeAssetWithClass= "Blueprint,Material"
+
+### CLI parameters (v2.0.0)
+
+* - scan_only - will scan project and print result, no any cleaning operations performed
+* - full_cleanup - will delete all unused assets and empty folders in project
+* - delete_assets_unused - flag to delete unused assets
+* - delete_folders_empty - flag to delete empty folders
+* - delete_files_external - flag to delete external files
+* - delete_files_corrupted - flag to delete corrupted asset files
+
+In v2.0.0 exclude settings must be specified in editor inside ProjectCleaner plugin window. 
 
 ### -Check
 > Shows only statistics. Wont perform any delete operations.
