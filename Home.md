@@ -112,3 +112,6 @@ The plugin also displays files that are not engine asset files but reside in the
 <img width="1000" alt="Screenshot 2023-06-04 020016" src="https://github.com/ashe23/ProjectCleaner/assets/8270558/6494734e-a49d-42ae-b3c2-0506cd1f646f">
 
 </p>
+
+## Blueprints and Python
+Most of plugin functionality are exposed via `UPjcSubsystem` class and can be used in blueprints or python scripts.
